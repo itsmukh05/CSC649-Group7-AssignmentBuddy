@@ -1,0 +1,14 @@
+
+# The packages needed to run Assignment Buddy
+
+# Frontend - chatbot user interface
+streamlit
+
+# LLM integration - xAI Grok API
+openai
+
+# Environment variables - secure API key management
+python-dotenv
+
+# Dataset processing - CSV data handling
+pandas
