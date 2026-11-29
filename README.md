@@ -169,3 +169,5 @@ Purpose:
 - Developing and refining sample academic Q&A content.
 - Improving project documentation.
 - Suggesting chatbot testing scenarios and improvements.
+
+FSKM GenAI Declaration : https://drive.google.com/drive/folders/1OSINYi8ldCiB1VMsQ6ngu6qTEnbY-BcJ?usp=sharing
