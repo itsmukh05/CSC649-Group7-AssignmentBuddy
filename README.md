@@ -34,10 +34,49 @@ This project is developed collaboratively by three CSC649 group members.
 
 ## 4. How to Run the Project
 
-- Open the project repository in Visual Studio Code or GitHub Codespaces.
-- Install required libraries: pip install -r requirements.txt
-- Copy .env.example to .env and insert your Grok API key: cp .env.example .env
-- Launch the chatbot: python streamlit run app/app.py
+Step 1: Download the Project
+
+- Open the Assignment Buddy GitHub Repository.
+- Click Code and Download ZIP.
+- Extract the downloaded ZIP file.
+
+Step 2: Open the Project
+
+- Open Visual Studio Code.
+- Click File → Open Folder.
+- Select the extracted project folder.
+- Open Terminal → New Terminal.
+
+Step 3: Create a Virtual Environment
+
+Run:
+- py -3.11 -m venv .venv
+
+Step 4: Activate the Virtual Environment
+
+Run these commands:
+- Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+- .\.venv\Scripts\Activate.ps1
+
+Step 5: Install Required Libraries
+
+Run:
+- python -m pip install -r requirements.txt
+
+Step 6: Set Up the API Key
+
+Copy .env.example and rename the copy to .env:
+- Copy-Item .env.example .env
+
+Open .env and add your xAI API key:
+- XAI_API_KEY=your_actual_api_key_here
+
+Save the file.
+
+Step 7: Run Assignment Buddy
+
+Run:
+- python -m streamlit run app/app.py
 
 ## 5. System Architecture
 
