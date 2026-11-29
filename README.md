@@ -34,6 +34,8 @@ This project is developed collaboratively by three CSC649 group members.
 
 ## 4. How to Run the Project
 
+Demonstration Video : https://youtu.be/QsmyVYwZWUQ?si=4jdMs9mLzDVoizcO
+
 Step 1: Download the Project
 
 - Open the Assignment Buddy GitHub Repository.
