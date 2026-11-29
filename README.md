@@ -30,7 +30,7 @@ This project is developed collaboratively by three CSC649 group members.
 |---|---|---|---|
 | 1 | MUHAMMAD AMMAR MUKHRIZ BIN BASRUL HISHAM | itsmukh05 | Project Leader |
 | 2 | MOHAMAD IMRAN BIN MOHAMAD ASTURA | mohdmran  | Backend Development  |
-| 3 | MUHAMMAD FARHAN DANISH BIN MOHD FAIZAL | farhandnish | Frontend |
+| 3 | MUHAMMAD FARHAN DANISH BIN MOHD FAIZAL | farhandnish | Frontend Development |
 
 ## 4. How to Run the Project
 
